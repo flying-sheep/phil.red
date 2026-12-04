@@ -678,13 +678,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxc-project/types@npm:^0.161":
-  version: 0.161.0
-  resolution: "@oxc-project/types@npm:0.161.0"
-  checksum: 10/d43ae5912679f13ebdccc38c1737241a15b8c7d4d47744d6b918c5aabfb2f9da0a78760f83f5dbc658cd72a6b5eac0a7b491a44da1078a565529b69346d88991
-  languageName: node
-  linkType: hard
-
 "@popperjs/core@npm:^2.11.8":
   version: 2.11.8
   resolution: "@popperjs/core@npm:2.11.8"
@@ -2494,7 +2487,6 @@ __metadata:
     "@mui/icons-material": "npm:^9.6.0"
     "@mui/material": "npm:^9.6.0"
     "@mui/system": "npm:^9.0.0"
-    "@oxc-project/types": "npm:^0.161"
     "@total-typescript/ts-reset": "npm:^0.6.1"
     "@tsconfig/strictest": "npm:^2.0.9"
     "@types/node": "npm:^26.6.11"

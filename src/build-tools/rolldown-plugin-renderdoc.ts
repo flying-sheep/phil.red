@@ -1,22 +1,17 @@
 import { promises as fs } from 'node:fs'
 import * as path from 'node:path'
-import type {
-	ObjectExpression,
-	ObjectProperty,
-	StringLiteral,
-} from '@oxc-project/types'
 import { globby } from 'globby'
 import MagicString from 'magic-string'
 import { walk } from 'oxc-walker'
-import type { Plugin, Rolldown } from 'vite'
-import { ASTError, type Document, ParseError, Type } from '../markup'
-import mdConvert from './md'
-import rstConvert from './rst'
+import type { ESTree, Plugin, Rolldown } from 'vite'
+import { ASTError, type Document, ParseError, Type } from '../markup/index.ts'
+import mdConvert from './md.tsx'
+import rstConvert from './rst.tsx'
 
 function getProp(
-	node: ObjectExpression,
+	node: ESTree.ObjectExpression,
 	key: string,
-): ObjectProperty | undefined {
+): ESTree.ObjectProperty | undefined {
 	for (const prop of node.properties) {
 		if (
 			prop.type === 'Property' &&
@@ -29,7 +24,7 @@ function getProp(
 	return undefined
 }
 
-function getVal(prop: ObjectProperty | undefined) {
+function getVal(prop: ESTree.ObjectProperty | undefined) {
 	if (prop?.type !== 'Property' || prop.value.type !== 'Literal')
 		return undefined
 	return prop.value.value
@@ -115,7 +110,7 @@ export const renderdoc = (config: Partial<Config> = {}): Plugin => {
 		// TODO: image
 		const types = new Set([Type.Vega])
 
-		const urlNodes: StringLiteral[] = []
+		const urlNodes: ESTree.StringLiteral[] = []
 		walk(ast, {
 			enter(node) {
 				if (node.type === 'ObjectExpression') {
