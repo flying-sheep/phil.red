@@ -1,5 +1,6 @@
-import type { Document } from '../markup'
+import type { Document } from '../markup/index.ts'
 
+// biome-ignore lint/correctness/useImportExtensions: directory, resolved by the renderdoc plugin
 import rawPosts from './rawPosts'
 
 export class Post {

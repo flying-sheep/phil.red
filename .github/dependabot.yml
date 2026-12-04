@@ -9,26 +9,25 @@ updates:
     groups:
       arborium:
         patterns:
-          - '@arborium/*'
+          - "@arborium/*"
       react:
         patterns:
           - react
           - react-dom
-          - '@types/react'
-          - '@types/react-dom'
+          - "@types/react"
+          - "@types/react-dom"
         # exclude-patterns: []
       mui:
         patterns:
-          - '@mui/*'
+          - "@mui/*"
       vega:
         patterns:
-          - 'vega'
-          - 'vega-*'
+          - "vega"
+          - "vega-*"
       vite:
         patterns:
-          - '@oxc-project/*'
-          - 'oxc-*'
-          - 'vite'
+          - "oxc-*"
+          - "vite"
       fontsource:
         patterns:
-          - '@fontsource/*'
+          - "@fontsource/*"

@@ -4,7 +4,7 @@
 import path from 'node:path'
 import { loadPyodide, type PyodideAPI } from 'pyodide'
 import type { PyProxy, PyProxyWithGet, PySequence } from 'pyodide/ffi'
-import pyodideMeta from 'pyodide/package.json'
+import pyodideMeta from 'pyodide/package.json' with { type: 'json' }
 
 export interface Node extends PyProxyWithGet {
 	parent: Element | undefined
