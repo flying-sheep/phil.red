@@ -10,16 +10,18 @@ on:
       - synchronize
       - closed
   workflow_dispatch:
-concurrency: deployment-${{ github.ref }}
+# closed PRs have github.ref == base branch, so key PR runs by number to not collide with main / other PRs
+concurrency: deployment-${{ github.event.pull_request.number || github.ref }}
 jobs:
   build:
+    if: github.event.action != 'closed'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - run: corepack enable
       - uses: actions/setup-node@v6
         with:
-          node-version: '24'
+          node-version: "24"
           cache: yarn
       - run: yarn install --immutable
       - run: yarn build --base=/phil.red/pr-${{ github.event.pull_request.number }}
@@ -35,19 +37,21 @@ jobs:
           path: dist
   deploy-preview:
     needs: build
-    if: github.event_name == 'pull_request'
+    # also run when build was skipped (PR closed), so removal doesn't depend on a successful build
+    if: ${{ !failure() && !cancelled() && github.event_name == 'pull_request' }}
     runs-on: ubuntu-latest
     # these permissions are used when my PR triggers the pr-preview-action
     # and when dependabot runs the comment part of the pr preview action
     permissions:
-      contents: write       # me doing Git stuff
-      issues: write         # dependabot comment
-      pull-requests: write  # dependabot comment
+      contents: write # me doing Git stuff
+      issues: write # dependabot comment
+      pull-requests: write # dependabot comment
     steps:
       - uses: actions/checkout@v6 # setup git
         with:
           persist-credentials: false
       - uses: actions/download-artifact@v7
+        if: github.event.action != 'closed'
         with:
           path: dist
       - uses: rossjrw/pr-preview-action@v1
