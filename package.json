@@ -69,7 +69,7 @@
 		"depcheck": "^1.4.7",
 		"globby": "^16.2.4",
 		"husky": ">=9.1.7",
-		"lint-staged": ">=17.6.3",
+		"lint-staged": ">=17.7.0",
 		"magic-string": "^1.4.5",
 		"markdown-it": "^15.0.3",
 		"oxc-walker": "^1.1.1",
