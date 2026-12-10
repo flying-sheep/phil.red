@@ -81,7 +81,7 @@
 		"vega-typings": "^2.3.0",
 		"vite": "^8.4.0"
 	},
-	"packageManager": "yarn@4.18.0",
+	"packageManager": "yarn@4.19.0",
 	"//": "https://github.com/yarnpkg/berry/issues/3366",
 	"resolutions": {
 		"node-gyp": "npm:optional-pkg@1"
