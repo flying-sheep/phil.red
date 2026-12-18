@@ -11,7 +11,7 @@ import rstConvert from './rst.tsx'
 function getProp(
 	node: ESTree.ObjectExpression,
 	key: string,
-): ESTree.ObjectProperty | undefined {
+): Exclude<ESTree.ObjectPropertyKind, ESTree.SpreadElement> | undefined {
 	for (const prop of node.properties) {
 		if (
 			prop.type === 'Property' &&
@@ -24,7 +24,9 @@ function getProp(
 	return undefined
 }
 
-function getVal(prop: ESTree.ObjectProperty | undefined) {
+function getVal(
+	prop: Exclude<ESTree.ObjectPropertyKind, ESTree.SpreadElement> | undefined,
+) {
 	if (prop?.type !== 'Property' || prop.value.type !== 'Literal')
 		return undefined
 	return prop.value.value
