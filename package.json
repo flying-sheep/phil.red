@@ -79,7 +79,7 @@
 		"typescript": "^6.0.3",
 		"unplugin-fonts": "^2.1.0",
 		"vega-typings": "^2.3.1",
-		"vite": "^8.4.3"
+		"vite": "^8.4.5"
 	},
 	"packageManager": "yarn@4.19.0",
 	"//": "https://github.com/yarnpkg/berry/issues/3366",
