@@ -50,8 +50,8 @@
 		"react-vega": "^8.0.0",
 		"temml": "^0.14.0",
 		"typed-jsx": "^0.1.1",
-		"vega": "^6.4.2",
-		"vega-embed": "^7.5.0",
+		"vega": "^6.4.3",
+		"vega-embed": "^8.0.0",
 		"vega-lite": "^6.5.0",
 		"vega-util": "^2.1.4"
 	},
