@@ -2274,12 +2274,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-string@npm:^1.0.0, magic-string@npm:^1.4.3, magic-string@npm:^1.4.5":
-  version: 1.4.5
-  resolution: "magic-string@npm:1.4.5"
+"magic-string@npm:^1.0.0, magic-string@npm:^1.4.3, magic-string@npm:^1.5.3":
+  version: 1.5.3
+  resolution: "magic-string@npm:1.5.3"
   dependencies:
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
-  checksum: 10/b5639b23f91f3c683e8cfeedee9933538c19ef63ecd2818285fe47524f831e2643fce5cd6ef0b4093e33505026e671daec14040dafba7d0b781c0b69abb277ac
+  checksum: 10/c5d8c3f8bf07225a8bb1af7bdd82cae74b8dc4ea3ecdba229b60cc5918b6ed9031f74579622c31807e40ef60a2adeba49beac79aab668846ed7e8e08c08c41f4
   languageName: node
   linkType: hard
 
@@ -2520,7 +2520,7 @@ __metadata:
     globby: "npm:^16.2.4"
     husky: "npm:>=9.1.7"
     lint-staged: "npm:>=17.7.0"
-    magic-string: "npm:^1.4.5"
+    magic-string: "npm:^1.5.3"
     markdown-it: "npm:^15.0.3"
     merge-sx: "npm:^4.0.1"
     notistack: "npm:^3.0.2"
