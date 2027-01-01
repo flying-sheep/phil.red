@@ -2540,8 +2540,8 @@ __metadata:
     typed-jsx: "npm:^0.1.1"
     typescript: "npm:^6.0.3"
     unplugin-fonts: "npm:^2.1.0"
-    vega: "npm:^6.4.3"
-    vega-embed: "npm:^8.0.0"
+    vega: "npm:^6.4.6"
+    vega-embed: "npm:^8.0.2"
     vega-lite: "npm:^6.5.0"
     vega-typings: "npm:^2.3.1"
     vega-util: "npm:^2.1.4"
@@ -3243,64 +3243,66 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vega-canvas@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "vega-canvas@npm:2.0.0"
-  checksum: 10/0e48cf6c191e9b99c6510fe9754ca1eb988ea25ef50a1f633c2b2ad0620d6d4853705e674422d814b9822ee045bc425f6eb02ee243e60285d3616d663b34bed5
+"vega-canvas@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "vega-canvas@npm:2.0.2"
+  dependencies:
+    vega-util: "npm:^2.1.7"
+  checksum: 10/40c6675869ceed6d377e49ab6940558a9299962cf2b510e424f4fab0aabe47ffefa217357b89b3b9a00908634ca59bac6757bfd6e188c10355cb07f32e4f6790
   languageName: node
   linkType: hard
 
-"vega-crossfilter@npm:~5.1.5":
-  version: 5.1.5
-  resolution: "vega-crossfilter@npm:5.1.5"
+"vega-crossfilter@npm:~5.1.8":
+  version: 5.1.8
+  resolution: "vega-crossfilter@npm:5.1.8"
   dependencies:
     d3-array: "npm:^3.2.4"
-    vega-dataflow: "npm:^6.1.5"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/cc25605ab7d0c85750bc2861f20fe13eb16b205bc6e7f665e0fbbee41063bb047aa064e52fa0ad8effd452fa77885a91731c43dafcc44fc0242240f792a8e344
+    vega-dataflow: "npm:^6.1.8"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/159d5a5fc6b2496f7f5eef13f359c8dba226e51bd55b13d80d7c588509a4105ef886de53848300017559708560aabf4ca533120124c5302420c1f854a457f31c
   languageName: node
   linkType: hard
 
-"vega-dataflow@npm:^6.1.5, vega-dataflow@npm:~6.1.5":
-  version: 6.1.5
-  resolution: "vega-dataflow@npm:6.1.5"
+"vega-dataflow@npm:^6.1.8, vega-dataflow@npm:~6.1.8":
+  version: 6.1.8
+  resolution: "vega-dataflow@npm:6.1.8"
   dependencies:
-    vega-format: "npm:^2.1.4"
-    vega-loader: "npm:^5.1.4"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/43b459fe8b969f7e97063bdc86d068fda22c6ad3734a84c2783866781fd89dfe6ff449d94b487a51249e3049d138fe9f9008c4de99cfa6ab03ac256242f019d5
+    vega-format: "npm:^2.1.7"
+    vega-loader: "npm:^5.1.7"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/5655c08a740f546f2a0af6c1fffcc81169812de3e28ec4e7d56da12f325d4208119691b03da7d44466e1b1a27c80bad41d73b15c81b59028032d765a122fb10f
   languageName: node
   linkType: hard
 
-"vega-embed@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "vega-embed@npm:8.0.0"
+"vega-embed@npm:^8.0.2":
+  version: 8.0.2
+  resolution: "vega-embed@npm:8.0.2"
   dependencies:
     fast-json-patch: "npm:^3.1.1"
     json-stringify-pretty-compact: "npm:^4.0.0"
     semver: "npm:^7.8.5"
     tslib: "npm:^2.8.1"
-    vega-interpreter: "npm:^2.3.2"
+    vega-interpreter: "npm:^2.3.6"
     vega-schema-url-parser: "npm:^3.0.2"
     vega-themes: "npm:3.0.0"
     vega-tooltip: "npm:^2.0.1"
   peerDependencies:
     vega: "*"
     vega-lite: "*"
-  checksum: 10/edca36293d6866cfa4a443c361344d495ca34cd4d7fe79e86ef2b018565bcb78f297bdd7e1b872d736f63ae0c649dfcbbb31f66a1618d51ce688a65fa7c299d6
+  checksum: 10/6481bab37c42d1b94a04d3fd24991f123bc94e15256fa1e8e4238ed22902279b2b808bdc331d366be62dc0729fff788b54105e294c67ff174487a780f16995ec
   languageName: node
   linkType: hard
 
-"vega-encode@npm:~5.2.3":
-  version: 5.2.3
-  resolution: "vega-encode@npm:5.2.3"
+"vega-encode@npm:~5.2.6":
+  version: 5.2.6
+  resolution: "vega-encode@npm:5.2.6"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-interpolate: "npm:^3.0.1"
-    vega-dataflow: "npm:^6.1.5"
-    vega-scale: "npm:^8.1.4"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/ab3295cee881b8b4c7be45c6f15b4efb031678225e91b6d973eb7d030d751615ed314c4020ee2ddb5dfbe750e3eec728519e35686c7183541bc1d846732fefbc
+    vega-dataflow: "npm:^6.1.8"
+    vega-scale: "npm:^8.1.7"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/65495a8190aab01aa2b6be5a0e46fbe6e13fad5d5aee7bf863699fe1724121f04a057372cd4b6390fc7f9a979879b2554f62eb039e77ceac0001c7181f538314
   languageName: node
   linkType: hard
 
@@ -3311,105 +3313,105 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vega-expression@npm:^6.2.3, vega-expression@npm:~6.2.2, vega-expression@npm:~6.2.3":
-  version: 6.2.3
-  resolution: "vega-expression@npm:6.2.3"
+"vega-expression@npm:^6.2.6, vega-expression@npm:~6.2.2, vega-expression@npm:~6.2.6":
+  version: 6.2.6
+  resolution: "vega-expression@npm:6.2.6"
   dependencies:
     "@types/estree": "npm:^1.0.9"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/9720494a0b083248dc3c1ff7a0add992937fafae2b0cf2f1c7bf9235bbc8150eecee236abede4613866afd9ec2498eb1f9f43c13c2af4289b2f5b537bb62068d
+    vega-util: "npm:^2.1.7"
+  checksum: 10/d9a30ca0a82f7cbf980f6c93f87b816beaf44381955139a47ad808824eb39afc4d47fa1d54b1059737cb725b58fb40dcc6b03d744a4f5f1f0cc39002bda5f89e
   languageName: node
   linkType: hard
 
-"vega-force@npm:~5.1.4":
-  version: 5.1.4
-  resolution: "vega-force@npm:5.1.4"
+"vega-force@npm:~5.1.7":
+  version: 5.1.7
+  resolution: "vega-force@npm:5.1.7"
   dependencies:
     d3-force: "npm:^3.0.0"
-    vega-dataflow: "npm:^6.1.5"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/2084aeac8be8654bd07dfeb3f7a01b56dff883bf21f4bbf75aea8170516bb4c3dad5d91806b1fafae14692ecb279aca4ec86f0a09b69757cd8327199c367ef04
+    vega-dataflow: "npm:^6.1.8"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/897bec6b5738305a2ddbfdc4f88d3f92c705c2deffd9244cb0257368e6694dbf1373a9f077735b6b73ae3f86a0dcac937a84906755ff0a62551eb9dc5e1602bf
   languageName: node
   linkType: hard
 
-"vega-format@npm:^2.1.4, vega-format@npm:~2.1.4":
-  version: 2.1.4
-  resolution: "vega-format@npm:2.1.4"
+"vega-format@npm:^2.1.7, vega-format@npm:~2.1.7":
+  version: 2.1.7
+  resolution: "vega-format@npm:2.1.7"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-format: "npm:^3.1.2"
     d3-time-format: "npm:^4.1.0"
-    vega-time: "npm:^3.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/b7b63921398e25d4b01d4322dbaf56a9d38f91a8bfadd4585fa0bf38d0bda8a6ea14c20d0eb8f8c52df90aab62ad58996c478ce19ba1d2afe828f0a1f2122c87
+    vega-time: "npm:^3.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/cad559480d922f2a7cfca0cccdd6d4f2df69387da9be92687220e3c77e786a3bfa1deea238fbe1d9bc49bad03259a59e2ca1e99e254988c13bc56ae8d2735b48
   languageName: node
   linkType: hard
 
-"vega-functions@npm:^6.2.3, vega-functions@npm:~6.2.3":
-  version: 6.2.3
-  resolution: "vega-functions@npm:6.2.3"
+"vega-functions@npm:^6.2.6, vega-functions@npm:~6.2.6":
+  version: 6.2.6
+  resolution: "vega-functions@npm:6.2.6"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-color: "npm:^3.1.0"
     d3-ease: "npm:^3.0.1"
     d3-geo: "npm:^3.1.1"
-    vega-dataflow: "npm:^6.1.5"
-    vega-expression: "npm:^6.2.3"
-    vega-scale: "npm:^8.1.4"
-    vega-scenegraph: "npm:^5.3.2"
-    vega-selections: "npm:^6.1.6"
-    vega-statistics: "npm:^2.0.1"
-    vega-time: "npm:^3.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/ab481c77a7f32acfd1265ef461419db265b5cf5ca23f505c3fe19260a02a3d4537100aa3a1294a6527e10d6f16da03caa41eb3bbd763b4aaf72412d165676372
+    vega-dataflow: "npm:^6.1.8"
+    vega-expression: "npm:^6.2.6"
+    vega-scale: "npm:^8.1.7"
+    vega-scenegraph: "npm:^5.3.5"
+    vega-selections: "npm:^6.1.9"
+    vega-statistics: "npm:^2.0.2"
+    vega-time: "npm:^3.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/7dbd24dd1227367e6b37364c2420bf7620f198daf87ff0556da5ab394425e6391e2c985af8aa4588c34cad25e0e8b7b2fc4454de7367b0156145065ebb174d49
   languageName: node
   linkType: hard
 
-"vega-geo@npm:~5.1.4":
-  version: 5.1.4
-  resolution: "vega-geo@npm:5.1.4"
+"vega-geo@npm:~5.1.7":
+  version: 5.1.7
+  resolution: "vega-geo@npm:5.1.7"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-color: "npm:^3.1.0"
     d3-geo: "npm:^3.1.1"
-    vega-canvas: "npm:^2.0.0"
-    vega-dataflow: "npm:^6.1.5"
-    vega-projection: "npm:^2.1.4"
-    vega-statistics: "npm:^2.0.1"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/ac34cc9eb5961300780b1d2aaf889a932cb79a794f848ebf42b1589df82bdb4c78a314345024c9e23f5a02112364c7328d9c1204aac6c6ca4fc23063449459ea
+    vega-canvas: "npm:^2.0.2"
+    vega-dataflow: "npm:^6.1.8"
+    vega-projection: "npm:^2.1.7"
+    vega-statistics: "npm:^2.0.2"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/13332ea7c16dd24f17d97ebc38310dfa1c85ed703e2014165a1993f5f1bdc101a52d92f6452b382a3008e15eae54ff70f9bfc971f7f95be42a14a0233c235007
   languageName: node
   linkType: hard
 
-"vega-hierarchy@npm:~5.1.4":
-  version: 5.1.4
-  resolution: "vega-hierarchy@npm:5.1.4"
+"vega-hierarchy@npm:~5.1.7":
+  version: 5.1.7
+  resolution: "vega-hierarchy@npm:5.1.7"
   dependencies:
     d3-hierarchy: "npm:^3.1.2"
-    vega-dataflow: "npm:^6.1.5"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/2d311f54d69d676c21d219ed0291e9d5f9da86892dc9d1e89ad6a9dad9d73d709c71c448dfddd3d37b7f951af693ba117f793e3c3dd2e61720ff487dde053dbc
+    vega-dataflow: "npm:^6.1.8"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/9c5032688ffc47409bb98ce272181c0fcd948ce34fe04fba3ccb3ea38ce97d6984075b9f41bf8a982e45360ee7fbed530b5ce402d1dd6a3d8d89a16b901da27a
   languageName: node
   linkType: hard
 
-"vega-interpreter@npm:^2.3.2":
-  version: 2.3.2
-  resolution: "vega-interpreter@npm:2.3.2"
+"vega-interpreter@npm:^2.3.6":
+  version: 2.3.6
+  resolution: "vega-interpreter@npm:2.3.6"
   dependencies:
-    vega-util: "npm:^2.1.3"
-  checksum: 10/31219e7070b43e0d80562e5cb31e7abd4f06d41eb36de0a4685e230e4b3f61ba4162729c8d791252f81c74d738219be1123fc2a7b41bb6e9286db94f807ec2f4
+    vega-util: "npm:^2.1.7"
+  checksum: 10/b9501a9429ab5996bfa6330ff9ccaa0afdb9ce47175f6a42c73256af10162f7c80005dc6ff1395d14b549e52655cfbfbdb9f6befe3955c76495d6badc79a1db5
   languageName: node
   linkType: hard
 
-"vega-label@npm:~2.1.5":
-  version: 2.1.5
-  resolution: "vega-label@npm:2.1.5"
+"vega-label@npm:~2.1.8":
+  version: 2.1.8
+  resolution: "vega-label@npm:2.1.8"
   dependencies:
-    vega-canvas: "npm:^2.0.0"
-    vega-dataflow: "npm:^6.1.5"
-    vega-scenegraph: "npm:^5.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/f1000f37789db5389671dd7123e5330386d63ccc7e8a408854d9ca4f6332be75183d54890f82822a3d9afd77dc152cbd37a51baf26e36d2dfbd3da2d87a3ffe6
+    vega-canvas: "npm:^2.0.2"
+    vega-dataflow: "npm:^6.1.8"
+    vega-scenegraph: "npm:^5.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/aa4547ad0829cd811c9e612c65e0c4ff094e590ca7ffae7bba1e3c30b7f090e8336243af0595caca5e245e016c4d3053aec2298e48e1de9bb96a4fe77abfe007
   languageName: node
   linkType: hard
 
@@ -3434,89 +3436,89 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vega-loader@npm:^5.1.4, vega-loader@npm:~5.1.4":
-  version: 5.1.4
-  resolution: "vega-loader@npm:5.1.4"
+"vega-loader@npm:^5.1.7, vega-loader@npm:~5.1.7":
+  version: 5.1.7
+  resolution: "vega-loader@npm:5.1.7"
   dependencies:
     d3-dsv: "npm:^3.0.1"
     topojson-client: "npm:^3.1.0"
-    vega-format: "npm:^2.1.4"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/8eb16339df207203a19bbf6e327524e521946fe6b2e4ce2d3bfb4b644a05aaf21b92f009b6a7cf11f54a7a5bab39795386cd781d08b28a06b2698082c99f88bf
+    vega-format: "npm:^2.1.7"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/56bc7663674668528ef3406efcc7c0853cf81c71eb9e37ff6389c5d21ca11f3323eee3730147b080721b4c61f58ea82ec298f31e0cf679381f12bde9d832cf1b
   languageName: node
   linkType: hard
 
-"vega-parser@npm:~7.1.4":
-  version: 7.1.4
-  resolution: "vega-parser@npm:7.1.4"
+"vega-parser@npm:~7.1.7":
+  version: 7.1.7
+  resolution: "vega-parser@npm:7.1.7"
   dependencies:
-    vega-dataflow: "npm:^6.1.5"
+    vega-dataflow: "npm:^6.1.8"
     vega-event-selector: "npm:^4.0.0"
-    vega-functions: "npm:^6.2.3"
-    vega-scale: "npm:^8.1.4"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/8a2f4679556f701c67999aa922fed66e7f4c399e169ef390f4448eab711c98cdb4047c10c1359446b55e330dcad0b72e5c812f17866e732c92529ceb8e04cd86
+    vega-functions: "npm:^6.2.6"
+    vega-scale: "npm:^8.1.7"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/7ab4f40cb1b8a2954577162b091377c661b68f5162613ad597849cd65277ecd19947f3727f4e87ecb1e1b3fef2e41de44ec65299fd95c876e3d3fa2b18dcb78f
   languageName: node
   linkType: hard
 
-"vega-projection@npm:^2.1.4, vega-projection@npm:~2.1.4":
-  version: 2.1.4
-  resolution: "vega-projection@npm:2.1.4"
+"vega-projection@npm:^2.1.7, vega-projection@npm:~2.1.7":
+  version: 2.1.7
+  resolution: "vega-projection@npm:2.1.7"
   dependencies:
     d3-geo: "npm:^3.1.1"
     d3-geo-projection: "npm:^4.0.0"
-    vega-scale: "npm:^8.1.4"
-  checksum: 10/34c63c657e2c474a59e869cd14d831dabd862004f12db4b76589fc710054535a42d9eb1881cb586d8449d34f5f03c8688118b45928362a44f6b707015bed7ecf
+    vega-scale: "npm:^8.1.7"
+  checksum: 10/7bb99297b2e3a0a944a6a9a22b3e9218c62a2f282d71de31851b6a5abe50205ccf2d8c9c92cb9b8b1b4a53b5e938b4a0b72ba2a6df15af96fe6c642d2da9ea92
   languageName: node
   linkType: hard
 
-"vega-regression@npm:~2.1.5":
-  version: 2.1.5
-  resolution: "vega-regression@npm:2.1.5"
+"vega-regression@npm:~2.1.8":
+  version: 2.1.8
+  resolution: "vega-regression@npm:2.1.8"
   dependencies:
     d3-array: "npm:^3.2.4"
-    vega-dataflow: "npm:^6.1.5"
-    vega-statistics: "npm:^2.0.1"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/1fcdf4f53b2bd5b5579d8a4a10934d5bc420daa315a78922b8c294e42636cd129302661a36ee9d6212ceae1352884136aa1122c318a4d3de34fafb28ab263da0
+    vega-dataflow: "npm:^6.1.8"
+    vega-statistics: "npm:^2.0.2"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/dd4890aff086c3a3b456343c5440aa9bac6f6ce5ab03b0d24dcde3684188a18dcbfd6041240cb4a2062d4b8777511ec0312d7f0379fabf0a2ccd339351256c42
   languageName: node
   linkType: hard
 
-"vega-runtime@npm:^7.1.4, vega-runtime@npm:~7.1.4":
-  version: 7.1.4
-  resolution: "vega-runtime@npm:7.1.4"
+"vega-runtime@npm:^7.1.7, vega-runtime@npm:~7.1.7":
+  version: 7.1.7
+  resolution: "vega-runtime@npm:7.1.7"
   dependencies:
-    vega-dataflow: "npm:^6.1.5"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/8f436e6b8460c22c11f43bc86596aaa55cd746f053fb8f57bb3f3d1be39b9a1817b66733441492274630edcb58e7cee97065585375383663d2fd13ca0c3e5a4c
+    vega-dataflow: "npm:^6.1.8"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/a961ad9571ca4cf805dd090756dce729cc12217b66fc1b709c5ed6bd1889a2ac8cbbb73debaf18335f02a18ccb0acef1318b7601ec21dc424e39e3e156f04fec
   languageName: node
   linkType: hard
 
-"vega-scale@npm:^8.1.4, vega-scale@npm:~8.1.4":
-  version: 8.1.4
-  resolution: "vega-scale@npm:8.1.4"
+"vega-scale@npm:^8.1.7, vega-scale@npm:~8.1.7":
+  version: 8.1.7
+  resolution: "vega-scale@npm:8.1.7"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-interpolate: "npm:^3.0.1"
     d3-scale: "npm:^4.0.2"
     d3-scale-chromatic: "npm:^3.1.0"
-    vega-time: "npm:^3.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/3acbd300a4643af59d89f7e9e77cffe3890f0ff2c1a83d8aef2b42132e4883d11d76342c5ac89940ae708e25c12d11610c16e6f6b7822ea3efa51fdb1201a8c8
+    vega-time: "npm:^3.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/d9c77eca4e70869decb16173fb016c31b08347bea6e448c5aa3f16b96ea91305745b0f8108ad803d1be97a671d22bc87678e9f949dab9895ee58f4c566a9f094
   languageName: node
   linkType: hard
 
-"vega-scenegraph@npm:^5.3.2, vega-scenegraph@npm:~5.3.2":
-  version: 5.3.2
-  resolution: "vega-scenegraph@npm:5.3.2"
+"vega-scenegraph@npm:^5.3.5, vega-scenegraph@npm:~5.3.5":
+  version: 5.3.5
+  resolution: "vega-scenegraph@npm:5.3.5"
   dependencies:
     d3-path: "npm:^3.1.0"
     d3-shape: "npm:^3.2.0"
-    vega-canvas: "npm:^2.0.0"
-    vega-loader: "npm:^5.1.4"
-    vega-scale: "npm:^8.1.4"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/5099104ceb96cb546988dff1327e34783ea514f32fa059e01c6169f0db9a5cd5ef626a108f61c23812117f69e85ef7f48d62d919cdfce3c3cf0c903262347acf
+    vega-canvas: "npm:^2.0.2"
+    vega-loader: "npm:^5.1.7"
+    vega-scale: "npm:^8.1.7"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/fc922d4db418356fa2fceb6b6f8c4f421a25242a65c3c0b1f41b2450afc9856affebdb0cf7ad59008c97e7ca7a89de8f5f534a859efe5c05ef70a6f1cb89bd56
   languageName: node
   linkType: hard
 
@@ -3527,23 +3529,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vega-selections@npm:^6.1.6":
-  version: 6.1.6
-  resolution: "vega-selections@npm:6.1.6"
+"vega-selections@npm:^6.1.9":
+  version: 6.1.9
+  resolution: "vega-selections@npm:6.1.9"
   dependencies:
     d3-array: "npm:3.2.4"
-    vega-expression: "npm:^6.2.3"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/72d4414beb7e92cec3e47e949cc78520cb61ef61733aef2fb343964e7a01a81ff827bf6749465f7b5137206bdc696f85da27b4b425ed4956c1092d78bd403ce9
+    vega-expression: "npm:^6.2.6"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/95f00faf67dddedda693c043013e5353c54e1147ab4a3e48c54e722f6f30976884c47f7412ebd4dccf233ba9a5b392a4ac146b3b854be056046f762c4fb871af
   languageName: node
   linkType: hard
 
-"vega-statistics@npm:^2.0.1, vega-statistics@npm:~2.0.1":
-  version: 2.0.1
-  resolution: "vega-statistics@npm:2.0.1"
+"vega-statistics@npm:^2.0.2, vega-statistics@npm:~2.0.2":
+  version: 2.0.2
+  resolution: "vega-statistics@npm:2.0.2"
   dependencies:
     d3-array: "npm:^3.2.4"
-  checksum: 10/e729daf67b94b9e38fdde5778ad2ad66ca40b23a0976eb0af3f705a5a7dd997ba0f4c47e6d08ba8b3a91a4159f69c7de96eaa518c507b400899d3e51d63e4fce
+  checksum: 10/a3f6e52d62a29ee5f582ae4d3c65064b5331e43fbc74ad97612a1ca069da5474b15490073f346776243c798a1f14a36372410b2becd834c5029caf15b22c7cdb
   languageName: node
   linkType: hard
 
@@ -3557,14 +3559,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vega-time@npm:^3.3.2, vega-time@npm:~3.3.2":
-  version: 3.3.2
-  resolution: "vega-time@npm:3.3.2"
+"vega-time@npm:^3.3.5, vega-time@npm:~3.3.5":
+  version: 3.3.5
+  resolution: "vega-time@npm:3.3.5"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-time: "npm:^3.1.0"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/344511dca5f814263a26adc4abf05b3a93fb3af41fc9088d8aa417c5271691429c3eb1d72393d4f99701da06edf00d225a07d329453365065eec5fd24c81883f
+    vega-util: "npm:^2.1.7"
+  checksum: 10/9ed7674509ace5cb004d0d13ee11d2fcb193fa872f64fcfece0721408baf5824fb7e6aae5cea52ab92a7301e95b57430c846d00327c1f87f11af1d9cfada8a2f
   languageName: node
   linkType: hard
 
@@ -3578,121 +3580,121 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vega-transforms@npm:~5.2.4":
-  version: 5.2.4
-  resolution: "vega-transforms@npm:5.2.4"
+"vega-transforms@npm:~5.2.7":
+  version: 5.2.7
+  resolution: "vega-transforms@npm:5.2.7"
   dependencies:
     d3-array: "npm:^3.2.4"
-    vega-dataflow: "npm:^6.1.5"
-    vega-statistics: "npm:^2.0.1"
-    vega-time: "npm:^3.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/61aafab6f98cd1974e5f2a90e5352baa6a78bd8592a166d0646c56d07b85d6742746c9a1a98d679fe6715ab2aacf76541e1636350ea1a3e8ab34e9ca29b72982
+    vega-dataflow: "npm:^6.1.8"
+    vega-statistics: "npm:^2.0.2"
+    vega-time: "npm:^3.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/af2824ed629b2d3a88705f2324bb910dd1cb5fef686df458fd28fc34d2b0ab219ad647b936de6d7ad25fb9ea0ce88fb055f4f356f72f2f98f0ecd9ecb66f754d
   languageName: node
   linkType: hard
 
-"vega-typings@npm:^2.1.0, vega-typings@npm:^2.3.1, vega-typings@npm:~2.3.2":
-  version: 2.3.2
-  resolution: "vega-typings@npm:2.3.2"
+"vega-typings@npm:^2.1.0, vega-typings@npm:^2.3.1, vega-typings@npm:~2.3.5":
+  version: 2.3.5
+  resolution: "vega-typings@npm:2.3.5"
   dependencies:
     "@types/geojson": "npm:7946.0.16"
     vega-event-selector: "npm:^4.0.0"
-    vega-expression: "npm:^6.2.3"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/dc1c93e4c4a3354a91ec7208a61b7c09c256aadf8d1a6ddad666ed96f1cf78ff62cf8eff3a77cca79590438f1b5a7542f6a68f9b4b5b08bd55d457cd17c8b3e2
+    vega-expression: "npm:^6.2.6"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/dcb15fb8ab3a72fa2cc633da46bdba4c3abc12a5f475b6b1ed0636adf0eca04de8403889b4fc078d2779b2abc74ac620d6743d64a77a74edbc5e7fa95c7f7db6
   languageName: node
   linkType: hard
 
-"vega-util@npm:^2.1.0, vega-util@npm:^2.1.3, vega-util@npm:^2.1.4, vega-util@npm:~2.1.3, vega-util@npm:~2.1.4":
-  version: 2.1.4
-  resolution: "vega-util@npm:2.1.4"
-  checksum: 10/dd766ff75272776b4494b5e2adf565ccacc3f3e0f94ce88b802c04453ad68dde3fb57175d7e3f3cec084a13f44cd4debda6e619256744c8c8bb7912f5a4cecf5
+"vega-util@npm:^2.1.0, vega-util@npm:^2.1.4, vega-util@npm:^2.1.7, vega-util@npm:~2.1.3, vega-util@npm:~2.1.7":
+  version: 2.1.7
+  resolution: "vega-util@npm:2.1.7"
+  checksum: 10/aa8da6844ab524bd99a7f9012c75d2d6b9404379af4ac2c0a6a203f1b9b64ce0135021425d476afc2372de11ca2a87674db16d67169a7e5cd7c783f7786ece0f
   languageName: node
   linkType: hard
 
-"vega-view-transforms@npm:~5.2.3":
-  version: 5.2.3
-  resolution: "vega-view-transforms@npm:5.2.3"
+"vega-view-transforms@npm:~5.2.6":
+  version: 5.2.6
+  resolution: "vega-view-transforms@npm:5.2.6"
   dependencies:
-    vega-dataflow: "npm:^6.1.5"
-    vega-scenegraph: "npm:^5.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/4a75d957a4f7ebdb046b885f1ca73e821435fb8dc81fedda884b6f3070324c32171717e0e764309161627765fe4ea5b4072ca59ba8a93e6a8fd06694497e52f5
+    vega-dataflow: "npm:^6.1.8"
+    vega-scenegraph: "npm:^5.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/02ee55da4b6efb3f4a4aa070193ff2a4e8c211f5397bdd02e673be685f2be6caaab08efd1d5cb1dba37452edd7b1009e2b26a3289c2abfd5a2e436bd06de04dc
   languageName: node
   linkType: hard
 
-"vega-view@npm:~6.2.2":
-  version: 6.2.2
-  resolution: "vega-view@npm:6.2.2"
+"vega-view@npm:~6.2.5":
+  version: 6.2.5
+  resolution: "vega-view@npm:6.2.5"
   dependencies:
     d3-array: "npm:^3.2.4"
     d3-timer: "npm:^3.0.1"
-    vega-dataflow: "npm:^6.1.5"
-    vega-format: "npm:^2.1.4"
-    vega-functions: "npm:^6.2.3"
-    vega-runtime: "npm:^7.1.4"
-    vega-scenegraph: "npm:^5.3.2"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/432a54c123cbbd93c7cc884fb35fcc6ec3751134c1078a24c36fbdab42799f246f3126edaa70a8152cf014e40e2336034c19af94b02f8985658dede7f407f730
+    vega-dataflow: "npm:^6.1.8"
+    vega-format: "npm:^2.1.7"
+    vega-functions: "npm:^6.2.6"
+    vega-runtime: "npm:^7.1.7"
+    vega-scenegraph: "npm:^5.3.5"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/942dcf9808e37d8898571f7f677a736ec695439ac745fb2c57258c24da59ef31cdbe558115ca0d9a136441ec563dc8968219a1ae3a3539a5d25e76bde523a727
   languageName: node
   linkType: hard
 
-"vega-voronoi@npm:~5.1.4":
-  version: 5.1.4
-  resolution: "vega-voronoi@npm:5.1.4"
+"vega-voronoi@npm:~5.1.7":
+  version: 5.1.7
+  resolution: "vega-voronoi@npm:5.1.7"
   dependencies:
     d3-delaunay: "npm:^6.0.4"
-    vega-dataflow: "npm:^6.1.5"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/6a22e6d094bf136b43830bc0ad152a2b30d2827e50696019b5a0c314c00ad2a8c1060f70ead73f8a38c993a73e5d35e0a3c9ac7aa0dd7705560590531e187d0b
+    vega-dataflow: "npm:^6.1.8"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/d518e487783cc1c8db37323eb91cb0b1214fc96a66a4c929a94c7779b28fde0aae76c2c94630998a92a70502144445123321048c3e2a07f0740cb80856c380e7
   languageName: node
   linkType: hard
 
-"vega-wordcloud@npm:~5.1.4":
-  version: 5.1.4
-  resolution: "vega-wordcloud@npm:5.1.4"
+"vega-wordcloud@npm:~5.1.7":
+  version: 5.1.7
+  resolution: "vega-wordcloud@npm:5.1.7"
   dependencies:
-    vega-canvas: "npm:^2.0.0"
-    vega-dataflow: "npm:^6.1.5"
-    vega-scale: "npm:^8.1.4"
-    vega-statistics: "npm:^2.0.1"
-    vega-util: "npm:^2.1.4"
-  checksum: 10/379c71adcdd1a3f12f6d61373e6d4580e636c1a3c8aface4bc3a9387d762cda07b69f6bd28f1945cfde839d3d314f600016de76ad21e7bd2ca4ceb4d974aad36
+    vega-canvas: "npm:^2.0.2"
+    vega-dataflow: "npm:^6.1.8"
+    vega-scale: "npm:^8.1.7"
+    vega-statistics: "npm:^2.0.2"
+    vega-util: "npm:^2.1.7"
+  checksum: 10/9ddf332a7f32e7ec7052f0475dfa0758fca5130f8bed2c7da706b71cdf13712bc3286dd0b7bf27374ee9c151d82dd67cd1bce01e108c60e90debc25f602db116
   languageName: node
   linkType: hard
 
-"vega@npm:^6.4.3":
-  version: 6.4.3
-  resolution: "vega@npm:6.4.3"
+"vega@npm:^6.4.6":
+  version: 6.4.6
+  resolution: "vega@npm:6.4.6"
   dependencies:
-    vega-crossfilter: "npm:~5.1.5"
-    vega-dataflow: "npm:~6.1.5"
-    vega-encode: "npm:~5.2.3"
+    vega-crossfilter: "npm:~5.1.8"
+    vega-dataflow: "npm:~6.1.8"
+    vega-encode: "npm:~5.2.6"
     vega-event-selector: "npm:~4.0.0"
-    vega-expression: "npm:~6.2.3"
-    vega-force: "npm:~5.1.4"
-    vega-format: "npm:~2.1.4"
-    vega-functions: "npm:~6.2.3"
-    vega-geo: "npm:~5.1.4"
-    vega-hierarchy: "npm:~5.1.4"
-    vega-label: "npm:~2.1.5"
-    vega-loader: "npm:~5.1.4"
-    vega-parser: "npm:~7.1.4"
-    vega-projection: "npm:~2.1.4"
-    vega-regression: "npm:~2.1.5"
-    vega-runtime: "npm:~7.1.4"
-    vega-scale: "npm:~8.1.4"
-    vega-scenegraph: "npm:~5.3.2"
-    vega-statistics: "npm:~2.0.1"
-    vega-time: "npm:~3.3.2"
-    vega-transforms: "npm:~5.2.4"
-    vega-typings: "npm:~2.3.2"
-    vega-util: "npm:~2.1.4"
-    vega-view: "npm:~6.2.2"
-    vega-view-transforms: "npm:~5.2.3"
-    vega-voronoi: "npm:~5.1.4"
-    vega-wordcloud: "npm:~5.1.4"
-  checksum: 10/54c8b669cc7c59300b911c70f3702080154e0f792cebf5a230185ffae19534eec7eecf205a7d04c8d8c32e579b77d9a383440758662944ac4ed6dbf9c05875f8
+    vega-expression: "npm:~6.2.6"
+    vega-force: "npm:~5.1.7"
+    vega-format: "npm:~2.1.7"
+    vega-functions: "npm:~6.2.6"
+    vega-geo: "npm:~5.1.7"
+    vega-hierarchy: "npm:~5.1.7"
+    vega-label: "npm:~2.1.8"
+    vega-loader: "npm:~5.1.7"
+    vega-parser: "npm:~7.1.7"
+    vega-projection: "npm:~2.1.7"
+    vega-regression: "npm:~2.1.8"
+    vega-runtime: "npm:~7.1.7"
+    vega-scale: "npm:~8.1.7"
+    vega-scenegraph: "npm:~5.3.5"
+    vega-statistics: "npm:~2.0.2"
+    vega-time: "npm:~3.3.5"
+    vega-transforms: "npm:~5.2.7"
+    vega-typings: "npm:~2.3.5"
+    vega-util: "npm:~2.1.7"
+    vega-view: "npm:~6.2.5"
+    vega-view-transforms: "npm:~5.2.6"
+    vega-voronoi: "npm:~5.1.7"
+    vega-wordcloud: "npm:~5.1.7"
+  checksum: 10/175a880949092343c85ca79756a0ddd0f491a534525d4d1327e1a03c75a057fb564c4a4fdc0fd09d04cc892cb013342778d1ad7b6f55352bbc1c2ad2c98db9c1
   languageName: node
   linkType: hard
 
