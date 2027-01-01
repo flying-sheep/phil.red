@@ -445,17 +445,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/iosevka-aile@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/iosevka-aile@npm:5.3.1"
-  checksum: 10/6e4f8cfc982467975d286842d48295766b1f1150625eea126152be51b00ae4bc92a4af2d507350e67164f315bfb075735ee773ff72b960de3ec08740f725eeb8
+"@fontsource/iosevka-aile@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/iosevka-aile@npm:6.0.1"
+  checksum: 10/dfceed9893a75a925808b5f91695b5c84fca23f4ae8bd8ae3850489a85810202e4c4fb373ea23c3267b63194360ba3eebe49f7325070745c090e9bef93a3155f
   languageName: node
   linkType: hard
 
-"@fontsource/iosevka@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/iosevka@npm:5.3.1"
-  checksum: 10/16ab0cddfcc329beb81b3d693689bd47784666a7dd94049a5fdc66c1f333ad790d0e32035a2eba82dea0cdcef779f85f378384097e313dd9f4e3e7a18c2b3429
+"@fontsource/iosevka@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/iosevka@npm:6.0.1"
+  checksum: 10/a01be9596be70035ce1d3b870ebd718aec6b467832b830942d95480af493f5d8ab24cb6ccbfd5e3c5bb7c4e80abcb97a84d86c9fffba00cb93c76e46dc892e52
   languageName: node
   linkType: hard
 
@@ -2502,8 +2502,8 @@ __metadata:
     "@dr.pogodin/react-helmet": "npm:^3.3.3"
     "@emotion/react": "npm:^11.14.0"
     "@emotion/styled": "npm:^11.14.1"
-    "@fontsource/iosevka": "npm:^5.3.1"
-    "@fontsource/iosevka-aile": "npm:^5.3.1"
+    "@fontsource/iosevka": "npm:^6.0.1"
+    "@fontsource/iosevka-aile": "npm:^6.0.1"
     "@mui/icons-material": "npm:^9.6.0"
     "@mui/material": "npm:^9.6.0"
     "@mui/system": "npm:^9.0.0"
